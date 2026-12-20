@@ -1,4 +1,4 @@
-# @amansanoj/ui (Monorepo)
+# ![@amansanoj/ui](https://studio.amansanoj.com/amansanoj/ui?format=banner)
 
 A production-grade, pre-styled UI component library workspace built for React 19 and compiled against `@amansanoj/brand` OKLCH design tokens.
 
